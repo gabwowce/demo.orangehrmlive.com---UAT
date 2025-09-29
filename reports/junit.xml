@@ -1,0 +1,38 @@
+<testsuites id="" name="" tests="16" failures="0" skipped="0" errors="0" time="101.775299">
+<testsuite name="login.spec.ts" timestamp="2025-09-29T05:28:38.245Z" hostname="chromium" tests="9" failures="0" skipped="0" time="40.634" errors="0">
+<testcase name="LOGIN scenarijus › LOGIN_01: teisingas prisijungimas" classname="login.spec.ts" time="4.47">
+</testcase>
+<testcase name="LOGIN scenarijus › LOGIN_02: blogas slaptažodis" classname="login.spec.ts" time="5.013">
+</testcase>
+<testcase name="LOGIN scenarijus › LOGIN_NEG: tušti laukai" classname="login.spec.ts" time="3.042">
+</testcase>
+<testcase name="LOGIN scenarijus › LOGIN_NEG: per trumpas slaptažodis (1 simbolis)" classname="login.spec.ts" time="6.811">
+</testcase>
+<testcase name="LOGIN scenarijus › LOGIN_NEG: 255 simbolių (riba)" classname="login.spec.ts" time="3.109">
+</testcase>
+<testcase name="LOGIN scenarijus › LOGIN_NEG: 256 simbolių (už ribos)" classname="login.spec.ts" time="5.247">
+</testcase>
+<testcase name="LOGIN scenarijus › LOGIN_NEG: SQL bandymas slaptažodyje" classname="login.spec.ts" time="3.482">
+</testcase>
+<testcase name="LOGIN scenarijus › LOGIN_NEG: SQL bandymas username" classname="login.spec.ts" time="6.359">
+</testcase>
+<testcase name="LOGIN scenarijus › LOGIN_NEG: vardas su simboliais" classname="login.spec.ts" time="3.101">
+</testcase>
+</testsuite>
+<testsuite name="myinfo.spec.ts" timestamp="2025-09-29T05:28:38.245Z" hostname="chromium" tests="7" failures="0" skipped="0" time="100.593" errors="0">
+<testcase name="MY INFO – invalid data › MYINFO_PHONE_NEG: simboliai telefone" classname="myinfo.spec.ts" time="29.422">
+</testcase>
+<testcase name="MY INFO – invalid data › MYINFO_PHONE_NEG: 1 simbolis (raidė)" classname="myinfo.spec.ts" time="14.016">
+</testcase>
+<testcase name="MY INFO – invalid data › MYINFO_PHONE_NEG: 255 simbolių (riba)" classname="myinfo.spec.ts" time="13.942">
+</testcase>
+<testcase name="MY INFO – invalid data › MYINFO_PHONE_NEG: 256 simbolių (už ribos)" classname="myinfo.spec.ts" time="10.369">
+</testcase>
+<testcase name="MY INFO – invalid data › MYINFO_DOB_NEG: ateities data" classname="myinfo.spec.ts" time="11.439">
+</testcase>
+<testcase name="MY INFO – invalid data › MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)" classname="myinfo.spec.ts" time="10.597">
+</testcase>
+<testcase name="MY INFO – invalid data › MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)" classname="myinfo.spec.ts" time="10.808">
+</testcase>
+</testsuite>
+</testsuites>

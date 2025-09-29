@@ -1,0 +1,587 @@
+datetime,case_id,scenario,title,status,duration_ms,error,screenshot,trace,project,browser
+"2025-09-25T09:21:30.376Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","timedOut","30007","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\LOGIN_01-1758792090376.png","","chromium","chromium"
+"2025-09-25T09:21:30.375Z","DIR_01","DIR","DIR_01: paieška pagal vardą – randa","timedOut","30010","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\DIR_01-1758792090376.png","","chromium","chromium"
+"2025-09-25T09:22:02.104Z","DIR_05","DIR","DIR_05: Reset išvalo filtrus","timedOut","30010","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\DIR_05-1758792122105.png","","chromium","chromium"
+"2025-09-25T09:22:02.126Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","timedOut","30009","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\LOGIN_02-1758792122126.png","","chromium","chromium"
+"2025-09-25T09:22:34.254Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","timedOut","30006","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\LOGIN_NEG-1758792154255.png","","chromium","chromium"
+"2025-09-25T09:23:06.547Z","LOGIN_NEG","LOGIN","LOGIN_NEG: neteisingas/silpnas","timedOut","30011","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\LOGIN_NEG-1758792186547.png","","chromium","chromium"
+"2025-09-25T09:23:20.339Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","3053","","","","chromium","chromium"
+"2025-09-25T09:23:23.622Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","3199","","","","chromium","chromium"
+"2025-09-25T09:23:26.778Z","DIR_01","DIR","DIR_01: paieška pagal vardą – randa","failed","9442","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  getByText(/Gauri\s+Smith/i)
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for getByText(/Gauri\s+Smith/i)[22m
+","reports\screenshots\DIR_01-1758792206778.png","","chromium","chromium"
+"2025-09-25T09:23:57.755Z","DIR_05","DIR","DIR_05: Reset išvalo filtrus","timedOut","30007","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\DIR_05-1758792237755.png","","chromium","chromium"
+"2025-09-25T09:37:27.636Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","11246","","","","chromium","chromium"
+"2025-09-25T09:37:30.904Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","3177","","","","chromium","chromium"
+"2025-09-25T09:37:35.329Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","4352","","","","chromium","chromium"
+"2025-09-25T09:37:39.388Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","3947","","","","chromium","chromium"
+"2025-09-25T09:37:44.830Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","5379","","","","chromium","chromium"
+"2025-09-25T09:37:46.460Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","timedOut","30006","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_PHONE_NEG-1758793066460.png","","chromium","chromium"
+"2025-09-25T09:37:47.852Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","2953","","","","chromium","chromium"
+"2025-09-25T09:37:51.081Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","3163","","","","chromium","chromium"
+"2025-09-25T09:37:55.965Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","4794","","","","chromium","chromium"
+"2025-09-25T09:37:58.857Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","2824","","","","chromium","chromium"
+"2025-09-25T09:38:17.776Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","timedOut","30002","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_PHONE_NEG-1758793097776.png","","chromium","chromium"
+"2025-09-25T09:38:49.344Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","timedOut","30016","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_PHONE_NEG-1758793129344.png","","chromium","chromium"
+"2025-09-25T09:39:20.822Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","timedOut","30003","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_PHONE_NEG-1758793160822.png","","chromium","chromium"
+"2025-09-25T09:39:52.409Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: ateities data","timedOut","30001","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_DOB_NEG-1758793192409.png","","chromium","chromium"
+"2025-09-25T09:40:23.907Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)","timedOut","30015","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_DOB_NEG-1758793223907.png","","chromium","chromium"
+"2025-09-25T09:40:55.503Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)","timedOut","30011","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_DOB_NEG-1758793255503.png","","chromium","chromium"
+"2025-09-25T09:47:20.055Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","3117","","","","chromium","chromium"
+"2025-09-25T09:47:22.608Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","passed","5655","","","","chromium","chromium"
+"2025-09-25T09:47:25.674Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","5523","","","","chromium","chromium"
+"2025-09-25T09:47:27.776Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","2029","","","","chromium","chromium"
+"2025-09-25T09:47:29.571Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","passed","6837","","","","chromium","chromium"
+"2025-09-25T09:47:31.296Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","3215","","","","chromium","chromium"
+"2025-09-25T09:47:35.148Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","3780","","","","chromium","chromium"
+"2025-09-25T09:47:37.358Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","passed","7677","","","","chromium","chromium"
+"2025-09-25T09:47:41.099Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","5865","","","","chromium","chromium"
+"2025-09-25T09:47:44.348Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","3170","","","","chromium","chromium"
+"2025-09-25T09:47:45.652Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","passed","8168","","","","chromium","chromium"
+"2025-09-25T09:47:47.373Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","2936","","","","chromium","chromium"
+"2025-09-25T09:47:50.276Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","2835","","","","chromium","chromium"
+"2025-09-25T09:47:51.459Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: ateities data","passed","5687","","","","chromium","chromium"
+"2025-09-25T09:47:57.944Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)","passed","6370","","","","chromium","chromium"
+"2025-09-25T09:48:03.992Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)","passed","5941","","","","chromium","chromium"
+"2025-09-25T09:54:25.605Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","3650","","","","chromium","chromium"
+"2025-09-25T09:54:28.860Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","3165","","","","chromium","chromium"
+"2025-09-25T09:54:30.982Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","2053","","","","chromium","chromium"
+"2025-09-25T09:54:33.055Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","failed","11006","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.oxd-input-group:has(label:has-text(\'Mobile\'))').getByText(/Invalid|Required|Incorrect|Should/i).first()
+Expected: visible
+Received: <element(s) not found>
+Timeout:  3000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 3000ms[22m
+[2m  - waiting for locator('div.oxd-input-group:has(label:has-text(\'Mobile\'))').getByText(/Invalid|Required|Incorrect|Should/i).first()[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1758794073055.png","","chromium","chromium"
+"2025-09-25T09:54:36.197Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","4920","","","","chromium","chromium"
+"2025-09-25T09:54:39.258Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","2992","","","","chromium","chromium"
+"2025-09-25T09:54:42.543Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","3210","","","","chromium","chromium"
+"2025-09-25T09:54:42.891Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","failed","8818","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.oxd-input-group:has(label:has-text(\'Mobile\'))').getByText(/Invalid|Required|Incorrect|Should/i).first()
+Expected: visible
+Received: <element(s) not found>
+Timeout:  3000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 3000ms[22m
+[2m  - waiting for locator('div.oxd-input-group:has(label:has-text(\'Mobile\'))').getByText(/Invalid|Required|Incorrect|Should/i).first()[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1758794082891.png","","chromium","chromium"
+"2025-09-25T09:54:47.507Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","4891","","","","chromium","chromium"
+"2025-09-25T09:54:50.431Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","2851","","","","chromium","chromium"
+"2025-09-25T09:54:53.145Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","failed","9168","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.oxd-input-group:has(label:has-text(\'Mobile\'))').getByText(/Invalid|Required|Incorrect|Should/i).first()
+Expected: visible
+Received: <element(s) not found>
+Timeout:  3000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 3000ms[22m
+[2m  - waiting for locator('div.oxd-input-group:has(label:has-text(\'Mobile\'))').getByText(/Invalid|Required|Incorrect|Should/i).first()[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1758794093145.png","","chromium","chromium"
+"2025-09-25T09:54:53.484Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","2979","","","","chromium","chromium"
+"2025-09-25T09:55:03.171Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","failed","8953","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.oxd-input-group:has(label:has-text(\'Mobile\'))').getByText(/Invalid|Required|Incorrect|Should/i).first()
+Expected: visible
+Received: <element(s) not found>
+Timeout:  3000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 3000ms[22m
+[2m  - waiting for locator('div.oxd-input-group:has(label:has-text(\'Mobile\'))').getByText(/Invalid|Required|Incorrect|Should/i).first()[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1758794103171.png","","chromium","chromium"
+"2025-09-25T09:55:15.633Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: ateities data","failed","11401","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.oxd-input-group:has(label:has-text(\'Date of Birth\'))').getByText(/Invalid|Incorrect|Future|Required/i).first()
+Expected: visible
+Received: <element(s) not found>
+Timeout:  3000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 3000ms[22m
+[2m  - waiting for locator('div.oxd-input-group:has(label:has-text(\'Date of Birth\'))').getByText(/Invalid|Incorrect|Future|Required/i).first()[22m
+","reports\screenshots\MYINFO_DOB_NEG-1758794115633.png","","chromium","chromium"
+"2025-09-25T09:55:25.544Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)","failed","8831","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.oxd-input-group:has(label:has-text(\'Date of Birth\'))').getByText(/Invalid|Incorrect|Future|Required/i).first()
+Expected: visible
+Received: <element(s) not found>
+Timeout:  3000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 3000ms[22m
+[2m  - waiting for locator('div.oxd-input-group:has(label:has-text(\'Date of Birth\'))').getByText(/Invalid|Incorrect|Future|Required/i).first()[22m
+","reports\screenshots\MYINFO_DOB_NEG-1758794125544.png","","chromium","chromium"
+"2025-09-25T09:55:35.350Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)","failed","8767","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.oxd-input-group:has(label:has-text(\'Date of Birth\'))').getByText(/Invalid|Incorrect|Future|Required/i).first()
+Expected: visible
+Received: <element(s) not found>
+Timeout:  3000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 3000ms[22m
+[2m  - waiting for locator('div.oxd-input-group:has(label:has-text(\'Date of Birth\'))').getByText(/Invalid|Incorrect|Future|Required/i).first()[22m
+","reports\screenshots\MYINFO_DOB_NEG-1758794135350.png","","chromium","chromium"
+"2025-09-25T10:04:19.191Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","11186","","","","chromium","chromium"
+"2025-09-25T10:04:22.636Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","3362","","","","chromium","chromium"
+"2025-09-25T10:04:24.353Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","failed","16227","Error: Nerasta nei klaidos žinutė, nei „Success“ pranešimas – patikrink lokatorius/timeout.","reports\screenshots\MYINFO_PHONE_NEG-1758794664353.png","","chromium","chromium"
+"2025-09-25T10:04:28.272Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","5548","","","","chromium","chromium"
+"2025-09-25T10:04:31.495Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","failed","6084","Error: Nerasta nei klaidos žinutė, nei „Success“ pranešimas – patikrink lokatorius/timeout.","reports\screenshots\MYINFO_PHONE_NEG-1758794671495.png","","chromium","chromium"
+"2025-09-25T10:04:31.657Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","3278","","","","chromium","chromium"
+"2025-09-25T10:04:37.866Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","6142","","","","chromium","chromium"
+"2025-09-25T10:04:38.802Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","failed","6275","Error: Nerasta nei klaidos žinutė, nei „Success“ pranešimas – patikrink lokatorius/timeout.","reports\screenshots\MYINFO_PHONE_NEG-1758794678802.png","","chromium","chromium"
+"2025-09-25T10:04:40.666Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","2727","","","","chromium","chromium"
+"2025-09-25T10:04:45.861Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","5120","","","","chromium","chromium"
+"2025-09-25T10:04:46.132Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","failed","6282","Error: Nerasta nei klaidos žinutė, nei „Success“ pranešimas – patikrink lokatorius/timeout.","reports\screenshots\MYINFO_PHONE_NEG-1758794686132.png","","chromium","chromium"
+"2025-09-25T10:04:48.794Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","2838","","","","chromium","chromium"
+"2025-09-25T10:04:52.277Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","3069","","","","chromium","chromium"
+"2025-09-25T10:04:53.152Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: ateities data","failed","5962","Error: Nerasta nei klaidos žinutė, nei „Success“ pranešimas – patikrink lokatorius/timeout.","reports\screenshots\MYINFO_DOB_NEG-1758794693153.png","","chromium","chromium"
+"2025-09-25T10:05:02.020Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)","failed","7808","Error: Nerasta nei klaidos žinutė, nei „Success“ pranešimas – patikrink lokatorius/timeout.","reports\screenshots\MYINFO_DOB_NEG-1758794702020.png","","chromium","chromium"
+"2025-09-25T10:05:10.980Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)","failed","7863","Error: Nerasta nei klaidos žinutė, nei „Success“ pranešimas – patikrink lokatorius/timeout.","reports\screenshots\MYINFO_DOB_NEG-1758794710980.png","","chromium","chromium"
+"2025-09-25T10:09:47.061Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","4084","","","","chromium","chromium"
+"2025-09-25T10:09:50.232Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","failed","7176","Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Save' }) resolved to 2 elements:
+    1) <button type=""submit"" data-v-10d463b7="""" class=""oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space"">…</button> aka locator('form').filter({ hasText: 'AddressStreet 1Street' }).getByRole('button')
+    2) <button type=""submit"" data-v-10d463b7="""" class=""oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space"">…</button> aka locator('form').filter({ hasText: 'Test2-- Select -- Save' }).getByRole('button')
+
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Save' })[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1758794990233.png","","chromium","chromium"
+"2025-09-25T10:09:50.354Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","3211","","","","chromium","chromium"
+"2025-09-25T10:09:54.086Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","3652","","","","chromium","chromium"
+"2025-09-25T10:09:59.216Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","4144","","","","chromium","chromium"
+"2025-09-25T10:10:02.144Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","2843","","","","chromium","chromium"
+"2025-09-25T10:10:05.232Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","2993","","","","chromium","chromium"
+"2025-09-25T10:10:07.987Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","failed","16767","Error: Nerasta nei klaida, nei Success – gal kito lauko privaloma klaida. Patikrink formą ekrane.","reports\screenshots\MYINFO_PHONE_NEG-1758795007987.png","","chromium","chromium"
+"2025-09-25T10:10:09.806Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","4511","","","","chromium","chromium"
+"2025-09-25T10:10:12.805Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","2930","","","","chromium","chromium"
+"2025-09-25T10:10:14.927Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","failed","5868","Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Save' }) resolved to 2 elements:
+    1) <button type=""submit"" data-v-10d463b7="""" class=""oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space"">…</button> aka locator('form').filter({ hasText: 'AddressStreet 1Street' }).getByRole('button')
+    2) <button type=""submit"" data-v-10d463b7="""" class=""oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space"">…</button> aka locator('form').filter({ hasText: 'Test2-- Select -- Save' }).getByRole('button')
+
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Save' })[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1758795014927.png","","chromium","chromium"
+"2025-09-25T10:10:16.010Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","3137","","","","chromium","chromium"
+"2025-09-25T10:10:21.866Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","failed","5904","Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Save' }) resolved to 2 elements:
+    1) <button type=""submit"" data-v-10d463b7="""" class=""oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space"">…</button> aka locator('form').filter({ hasText: 'AddressStreet 1Street' }).getByRole('button')
+    2) <button type=""submit"" data-v-10d463b7="""" class=""oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space"">…</button> aka locator('form').filter({ hasText: 'Test2-- Select -- Save' }).getByRole('button')
+
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Save' })[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1758795021866.png","","chromium","chromium"
+"2025-09-25T10:10:30.463Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: ateities data","failed","7612","Error: Nerasta nei klaidos žinutė, nei „Success“ pranešimas – patikrink lokatorius/timeout.","reports\screenshots\MYINFO_DOB_NEG-1758795030463.png","","chromium","chromium"
+"2025-09-25T10:10:39.381Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)","failed","7794","Error: Nerasta nei klaidos žinutė, nei „Success“ pranešimas – patikrink lokatorius/timeout.","reports\screenshots\MYINFO_DOB_NEG-1758795039381.png","","chromium","chromium"
+"2025-09-25T10:10:46.579Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)","failed","6143","Error: Nerasta nei klaidos žinutė, nei „Success“ pranešimas – patikrink lokatorius/timeout.","reports\screenshots\MYINFO_DOB_NEG-1758795046579.png","","chromium","chromium"
+"2025-09-25T10:25:29.493Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","27113","","","","chromium","chromium"
+"2025-09-25T10:25:34.629Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","timedOut","30013","[31mTest timeout of 30000ms exceeded while running ""beforeEach"" hook.[39m","reports\screenshots\MYINFO_PHONE_NEG-1758795934629.png","","chromium","chromium"
+"2025-09-25T10:25:47.777Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","failed","11598","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  getByText(/Invalid credentials/i)
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for getByText(/Invalid credentials/i)[22m
+[2m    - waiting for"" https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate"" navigation to finish...[22m
+","reports\screenshots\LOGIN_02-1758795947777.png","","chromium","chromium"
+"2025-09-25T10:26:01.317Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","9863","","","","chromium","chromium"
+"2025-09-25T10:26:07.042Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","timedOut","30012","[31mTest timeout of 30000ms exceeded while running ""beforeEach"" hook.[39m","reports\screenshots\MYINFO_PHONE_NEG-1758795967042.png","","chromium","chromium"
+"2025-09-25T10:26:21.888Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","failed","15016","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  getByText(/Invalid credentials|Required|Please|invalid/i).first()
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for getByText(/Invalid credentials|Required|Please|invalid/i).first()[22m
+[2m    - waiting for navigation to finish...[22m
+","reports\screenshots\LOGIN_NEG-1758795981889.png","","chromium","chromium"
+"2025-09-25T10:26:28.906Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","failed","20747","Error: [2mexpect([22m[31mpage[39m[2m).[22mtoHaveURL[2m([22m[32mexpected[39m[2m)[22m failed
+
+Expected pattern: [32m/dashboard/i[39m
+Received string:  [31m""""[39m
+Timeout: 5000ms
+
+Call log:
+[2m  - Expect ""toHaveURL"" with timeout 5000ms[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1758795988907.png","","chromium","chromium"
+"2025-09-25T10:26:38.011Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","failed","12585","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  getByText(/Invalid credentials|Required|Please|invalid/i).first()
+Expected: visible
+Received: undefined
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for getByText(/Invalid credentials|Required|Please|invalid/i).first()[22m
+","reports\screenshots\LOGIN_NEG-1758795998011.png","","chromium","chromium"
+"2025-09-25T10:26:54.658Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","15396","","","","chromium","chromium"
+"2025-09-25T10:27:00.723Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","timedOut","30007","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_PHONE_NEG-1758796020723.png","","chromium","chromium"
+"2025-09-25T10:27:19.500Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","24699","","","","chromium","chromium"
+"2025-09-25T10:27:31.772Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: ateities data","timedOut","30002","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_DOB_NEG-1758796051772.png","","chromium","chromium"
+"2025-09-25T10:27:34.977Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","15366","","","","chromium","chromium"
+"2025-09-25T10:27:46.940Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)","failed","14036","Error: [2mexpect([22m[31mpage[39m[2m).[22mtoHaveURL[2m([22m[32mexpected[39m[2m)[22m failed
+
+Expected pattern: [32m/dashboard/i[39m
+Received string:  [31m""""[39m
+Timeout: 5000ms
+
+Call log:
+[2m  - Expect ""toHaveURL"" with timeout 5000ms[22m
+","reports\screenshots\MYINFO_DOB_NEG-1758796066941.png","","chromium","chromium"
+"2025-09-25T10:27:47.867Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","failed","12717","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  getByText(/Invalid credentials|Required|Please|invalid/i).first()
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for getByText(/Invalid credentials|Required|Please|invalid/i).first()[22m
+[2m    - waiting for"" https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate"" navigation to finish...[22m
+[2m    - navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/auth/login""[22m
+","reports\screenshots\LOGIN_NEG-1758796067867.png","","chromium","chromium"
+"2025-09-25T10:28:18.605Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)","timedOut","30007","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_DOB_NEG-1758796098605.png","","chromium","chromium"
+"2025-09-29T04:47:55.091Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","10396","","","","chromium","chromium"
+"2025-09-29T04:47:58.441Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","3255","","","","chromium","chromium"
+"2025-09-29T04:48:02.378Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","3859","","","","chromium","chromium"
+"2025-09-29T04:48:06.226Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","3183","","","","chromium","chromium"
+"2025-09-29T04:48:09.589Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","3289","","","","chromium","chromium"
+"2025-09-29T04:48:12.796Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","3128","","","","chromium","chromium"
+"2025-09-29T04:48:14.773Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","timedOut","30005","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_PHONE_NEG-1759121294773.png","","chromium","chromium"
+"2025-09-29T04:48:16.183Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","3304","","","","chromium","chromium"
+"2025-09-29T04:48:19.642Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","3399","","","","chromium","chromium"
+"2025-09-29T04:48:22.839Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","3130","","","","chromium","chromium"
+"2025-09-29T04:48:46.070Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","timedOut","30007","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_PHONE_NEG-1759121326070.png","","chromium","chromium"
+"2025-09-29T04:49:17.454Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","timedOut","30007","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_PHONE_NEG-1759121357454.png","","chromium","chromium"
+"2025-09-29T04:49:48.961Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","timedOut","30004","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_PHONE_NEG-1759121388962.png","","chromium","chromium"
+"2025-09-29T04:50:20.509Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: ateities data","timedOut","30007","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_DOB_NEG-1759121420509.png","","chromium","chromium"
+"2025-09-29T04:50:52.249Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)","timedOut","30008","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_DOB_NEG-1759121452250.png","","chromium","chromium"
+"2025-09-29T04:51:23.779Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)","timedOut","30007","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_DOB_NEG-1759121483779.png","","chromium","chromium"
+"2025-09-29T04:54:26.946Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","3495","","","","chromium","chromium"
+"2025-09-29T04:54:30.916Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","3846","","","","chromium","chromium"
+"2025-09-29T04:54:33.312Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","2264","","","","chromium","chromium"
+"2025-09-29T04:54:36.821Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","3215","","","","chromium","chromium"
+"2025-09-29T04:54:40.239Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","3280","","","","chromium","chromium"
+"2025-09-29T04:54:43.986Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","3159","","","","chromium","chromium"
+"2025-09-29T04:54:47.442Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","3326","","","","chromium","chromium"
+"2025-09-29T04:54:50.827Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","3255","","","","chromium","chromium"
+"2025-09-29T04:54:53.534Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","timedOut","30011","[31mTest timeout of 30000ms exceeded while running ""beforeEach"" hook.[39m","reports\screenshots\MYINFO_PHONE_NEG-1759121693534.png","","chromium","chromium"
+"2025-09-29T04:54:54.085Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","3093","","","","chromium","chromium"
+"2025-09-29T04:55:25.798Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","timedOut","30010","[31mTest timeout of 30000ms exceeded while running ""beforeEach"" hook.[39m","reports\screenshots\MYINFO_PHONE_NEG-1759121725799.png","","chromium","chromium"
+"2025-09-29T04:55:57.998Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","timedOut","30014","[31mTest timeout of 30000ms exceeded while running ""beforeEach"" hook.[39m","reports\screenshots\MYINFO_PHONE_NEG-1759121757998.png","","chromium","chromium"
+"2025-09-29T04:56:02.912Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","interrupted","2832","","reports\screenshots\MYINFO_PHONE_NEG-1759121762912.png","","chromium","chromium"
+"2025-09-29T04:56:28.601Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","3139","","","","chromium","chromium"
+"2025-09-29T04:56:34.134Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","5387","","","","chromium","chromium"
+"2025-09-29T04:56:36.540Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","2267","","","","chromium","chromium"
+"2025-09-29T04:56:39.003Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","failed","13441","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+============================================================","reports\screenshots\MYINFO_PHONE_NEG-1759121799004.png","","chromium","chromium"
+"2025-09-29T04:56:40.186Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","3303","","","","chromium","chromium"
+"2025-09-29T04:56:43.344Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","3010","","","","chromium","chromium"
+"2025-09-29T04:56:46.583Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","3115","","","","chromium","chromium"
+"2025-09-29T04:56:46.708Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","interrupted","6014","","reports\screenshots\MYINFO_PHONE_NEG-1759121806709.png","","chromium","chromium"
+"2025-09-29T05:06:05.407Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","7192","","","","chromium","chromium"
+"2025-09-29T05:06:09.061Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","3476","","","","chromium","chromium"
+"2025-09-29T05:06:11.628Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","failed","13336","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_PHONE_NEG-1759122371628.png","","chromium","chromium"
+"2025-09-29T05:06:13.851Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","4664","","","","chromium","chromium"
+"2025-09-29T05:06:18.068Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","3455","","","","chromium","chromium"
+"2025-09-29T05:06:23.228Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","5020","","","","chromium","chromium"
+"2025-09-29T05:06:26.348Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","3006","","","","chromium","chromium"
+"2025-09-29T05:06:26.266Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","failed","13245","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_PHONE_NEG-1759122386266.png","","chromium","chromium"
+"2025-09-29T05:06:29.960Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","3457","","","","chromium","chromium"
+"2025-09-29T05:06:35.523Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","5413","","","","chromium","chromium"
+"2025-09-29T05:06:38.654Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","3020","","","","chromium","chromium"
+"2025-09-29T05:06:41.652Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","failed","13286","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_PHONE_NEG-1759122401653.png","","chromium","chromium"
+"2025-09-29T05:06:56.083Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","failed","13155","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_PHONE_NEG-1759122416083.png","","chromium","chromium"
+"2025-09-29T05:07:10.660Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: ateities data","failed","13245","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_DOB_NEG-1759122430660.png","","chromium","chromium"
+"2025-09-29T05:07:27.756Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)","failed","15787","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_DOB_NEG-1759122447756.png","","chromium","chromium"
+"2025-09-29T05:07:45.172Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)","failed","16057","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_DOB_NEG-1759122465172.png","","chromium","chromium"
+"2025-09-29T05:14:37.896Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","3192","","","","chromium","chromium"
+"2025-09-29T05:14:41.314Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","3284","","","","chromium","chromium"
+"2025-09-29T05:14:45.583Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","4145","","","","chromium","chromium"
+"2025-09-29T05:14:48.049Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","failed","13260","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_PHONE_NEG-1759122888049.png","","chromium","chromium"
+"2025-09-29T05:14:49.159Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","3408","","","","chromium","chromium"
+"2025-09-29T05:14:55.863Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","6507","","","","chromium","chromium"
+"2025-09-29T05:14:59.203Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","3198","","","","chromium","chromium"
+"2025-09-29T05:15:04.904Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","5558","","","","chromium","chromium"
+"2025-09-29T05:15:05.915Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","failed","16560","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_PHONE_NEG-1759122905915.png","","chromium","chromium"
+"2025-09-29T05:15:08.212Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","3007","","","","chromium","chromium"
+"2025-09-29T05:15:11.444Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","3116","","","","chromium","chromium"
+"2025-09-29T05:15:20.397Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","failed","13209","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_PHONE_NEG-1759122920397.png","","chromium","chromium"
+"2025-09-29T05:15:36.272Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","failed","14504","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/contactDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_PHONE_NEG-1759122936273.png","","chromium","chromium"
+"2025-09-29T05:15:51.313Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: ateities data","failed","13297","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_DOB_NEG-1759122951313.png","","chromium","chromium"
+"2025-09-29T05:16:06.587Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)","failed","13426","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_DOB_NEG-1759122966587.png","","chromium","chromium"
+"2025-09-29T05:16:21.541Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)","failed","13299","TimeoutError: page.waitForURL: Timeout 10000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until ""load""
+  navigated to ""https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7""
+============================================================","reports\screenshots\MYINFO_DOB_NEG-1759122981541.png","","chromium","chromium"
+"2025-09-29T05:18:33.898Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","4989","","","","chromium","chromium"
+"2025-09-29T05:18:37.422Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","3384","","","","chromium","chromium"
+"2025-09-29T05:18:39.768Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","2211","","","","chromium","chromium"
+"2025-09-29T05:18:42.514Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","failed","13470","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1759123122514.png","","chromium","chromium"
+"2025-09-29T05:18:45.429Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","5091","","","","chromium","chromium"
+"2025-09-29T05:18:50.494Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","4908","","","","chromium","chromium"
+"2025-09-29T05:18:55.702Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","5057","","","","chromium","chromium"
+"2025-09-29T05:18:56.628Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","failed","12831","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1759123136628.png","","chromium","chromium"
+"2025-09-29T05:19:00.553Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","3672","","","","chromium","chromium"
+"2025-09-29T05:19:04.453Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","3774","","","","chromium","chromium"
+"2025-09-29T05:19:07.933Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","3154","","","","chromium","chromium"
+"2025-09-29T05:19:09.466Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","failed","11425","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1759123149466.png","","chromium","chromium"
+"2025-09-29T05:19:22.284Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","failed","11536","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1759123162285.png","","chromium","chromium"
+"2025-09-29T05:19:35.087Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: ateities data","failed","11478","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_DOB_NEG-1759123175087.png","","chromium","chromium"
+"2025-09-29T05:19:47.448Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)","failed","11047","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_DOB_NEG-1759123187448.png","","chromium","chromium"
+"2025-09-29T05:20:00.361Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)","failed","11611","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_DOB_NEG-1759123200361.png","","chromium","chromium"
+"2025-09-29T05:23:32.562Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","3490","","","","chromium","chromium"
+"2025-09-29T05:23:38.754Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","6064","","","","chromium","chromium"
+"2025-09-29T05:23:41.060Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","2194","","","","chromium","chromium"
+"2025-09-29T05:23:42.235Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","failed","13059","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1759123422235.png","","chromium","chromium"
+"2025-09-29T05:23:46.661Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","5260","","","","chromium","chromium"
+"2025-09-29T05:23:49.840Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","3043","","","","chromium","chromium"
+"2025-09-29T05:23:52.980Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","3013","","","","chromium","chromium"
+"2025-09-29T05:23:54.594Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","failed","11104","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1759123434594.png","","chromium","chromium"
+"2025-09-29T05:24:04.775Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","11657","","","","chromium","chromium"
+"2025-09-29T05:24:06.801Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","failed","10894","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1759123446801.png","","chromium","chromium"
+"2025-09-29T05:24:08.675Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","2985","","","","chromium","chromium"
+"2025-09-29T05:24:11.898Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","3095","","","","chromium","chromium"
+"2025-09-29T05:24:18.929Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 256 simbolių (už ribos)","failed","10800","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Contact Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_PHONE_NEG-1759123458929.png","","chromium","chromium"
+"2025-09-29T05:24:33.194Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: ateities data","failed","12938","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_DOB_NEG-1759123473194.png","","chromium","chromium"
+"2025-09-29T05:24:45.573Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: neteisingas formatas (mėnuo/diena sukeisti)","failed","10961","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_DOB_NEG-1759123485573.png","","chromium","chromium"
+"2025-09-29T05:24:57.885Z","MYINFO_DOB_NEG","MYINFO","MYINFO_DOB_NEG: kraštinė reikšmė (labai sena data)","failed","11029","Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m failed
+
+Locator:  locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })
+Expected: visible
+Received: <element(s) not found>
+Timeout:  5000ms
+
+Call log:
+[2m  - Expect ""toBeVisible"" with timeout 5000ms[22m
+[2m  - waiting for locator('div.orangehrm-edit-employee-content').locator('div.orangehrm-card-container').filter({ has: getByRole('heading', { name: /Personal Details/i, level: 6 }) })[22m
+","reports\screenshots\MYINFO_DOB_NEG-1759123497885.png","","chromium","chromium"
+"2025-09-29T05:26:09.882Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","3275","","","","chromium","chromium"
+"2025-09-29T05:26:15.362Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","5303","","","","chromium","chromium"
+"2025-09-29T05:26:17.723Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","2193","","","","chromium","chromium"
+"2025-09-29T05:26:21.599Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","3249","","","","chromium","chromium"
+"2025-09-29T05:26:26.345Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","4599","","","","chromium","chromium"
+"2025-09-29T05:26:29.645Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","3158","","","","chromium","chromium"
+"2025-09-29T05:26:34.923Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","5154","","","","chromium","chromium"
+"2025-09-29T05:26:36.727Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: simboliai telefone","timedOut","30006","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_PHONE_NEG-1759123596727.png","","chromium","chromium"
+"2025-09-29T05:26:38.446Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","2997","","","","chromium","chromium"
+"2025-09-29T05:26:41.841Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","3238","","","","chromium","chromium"
+"2025-09-29T05:27:08.485Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 1 simbolis (raidė)","timedOut","30000","[31mTest timeout of 30000ms exceeded.[39m","reports\screenshots\MYINFO_PHONE_NEG-1759123628486.png","","chromium","chromium"
+"2025-09-29T05:27:11.621Z","MYINFO_PHONE_NEG","MYINFO","MYINFO_PHONE_NEG: 255 simbolių (riba)","interrupted","1545","","reports\screenshots\MYINFO_PHONE_NEG-1759123631621.png","","chromium","chromium"
+"2025-09-29T05:28:43.401Z","LOGIN_01","LOGIN","LOGIN_01: teisingas prisijungimas","passed","4334","","","","chromium","chromium"
+"2025-09-29T05:28:48.429Z","LOGIN_02","LOGIN","LOGIN_02: blogas slaptažodis","passed","4877","","","","chromium","chromium"
+"2025-09-29T05:28:51.293Z","LOGIN_NEG","LOGIN","LOGIN_NEG: tušti laukai","passed","2717","","","","chromium","chromium"
+"2025-09-29T05:28:58.314Z","LOGIN_NEG","LOGIN","LOGIN_NEG: per trumpas slaptažodis (1 simbolis)","passed","6687","","","","chromium","chromium"
+"2025-09-29T05:29:01.436Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 255 simbolių (riba)","passed","2985","","","","chromium","chromium"
+"2025-09-29T05:29:06.699Z","LOGIN_NEG","LOGIN","LOGIN_NEG: 256 simbolių (už ribos)","passed","5127","","","","chromium","chromium"
+"2025-09-29T05:29:10.193Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas slaptažodyje","passed","3363","","","","chromium","chromium"
+"2025-09-29T05:29:16.570Z","LOGIN_NEG","LOGIN","LOGIN_NEG: SQL bandymas username","passed","6247","","","","chromium","chromium"
+"2025-09-29T05:29:19.673Z","LOGIN_NEG","LOGIN","LOGIN_NEG: vardas su simboliais","passed","2980","","","","chromium","chromium"
